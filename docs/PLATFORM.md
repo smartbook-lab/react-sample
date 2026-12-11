@@ -1,5 +1,7 @@
 # React setup
 
+Start with [clone-to-run setup](SETUP.md) for installation, app registration and .env values.
+
 A Vite React client with a same-origin proxy to the standalone Node backend.
 
 ```sh
